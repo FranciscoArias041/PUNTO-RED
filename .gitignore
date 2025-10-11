@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+
+# Env reales
+.env
+.env.*
+!.env.example
+
+# SO / editor
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+
+    <title>PUNTORED · Referencias y Pagos</title>
+    <meta
+      name="description"
+      content="PUNTORED — Crea, consulta y administra referencias de pago: reportes, cancelaciones, comprobantes PDF y dashboard moderno."
+    />
+    <meta name="keywords" content="Puntored, pagos referenciados, referencias, dashboard, reportes" />
+    <meta name="author" content="PUNTORED" />
+
+    <!-- Color UI del navegador / PWA -->
+    <meta name="theme-color" content="#0b0b0f" />
+    <meta name="color-scheme" content="dark light" />
+
+    <!-- iOS / modo standalone -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="PUNTORED" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- Favicon e íconos -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180.png" />
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#e11d48" />
+
+    <!-- Manifest (PWA) -->
+    <link rel="manifest" href="/site.webmanifest" crossorigin="use-credentials" />
+
+    <!-- Open Graph / Twitter (preview al compartir) -->
+    <meta property="og:title" content="PUNTORED · Referencias y Pagos" />
+    <meta property="og:description" content="Dashboard, reportes, cancelaciones y comprobantes PDF." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/og-cover.png" />
+    <meta property="og:site_name" content="PUNTORED" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Canonical (SEO) -->
+    <link rel="canonical" href="/" />
+
+
+    <!-- Pequeño “guard” para preferir dark desde el primer paint -->
+    <style>
+      :root { color-scheme: dark; }
+      html, body { background-color:#0b0b0f; }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Medición opcional (actívala si usas analytics)
+    <script>
+      // window.dataLayer = window.dataLayer || [];
+      // function gtag(){dataLayer.push(arguments);}
+      // gtag('js', new Date()); gtag('config', 'G-XXXXXXX');
+    </script>
+    -->
+  </body>
+</html>
