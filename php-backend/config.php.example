@@ -1,0 +1,14 @@
+<?php
+return [
+  "api" => [
+    "base"           => "https://sandbox-v1.portalventas.net/v1",
+    "username"       => "<USUARIO_SANDBOX>",
+    "password"       => "<PASSWORD_SANDBOX>",
+    "connectTimeout" => 10,
+    "timeout"        => 30,
+  ],
+  "cache" => [
+    "token_path" => sys_get_temp_dir()."/puntored.jwt.json",
+    "ttl_secs"   => 23*60*60,
+  ],
+];

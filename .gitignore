@@ -11,3 +11,10 @@ dist/
 .DS_Store
 Thumbs.db
 *.log
+
+/php-backend/config.php
+/php-backend/.env
+/php-backend/*.jwt.json
+/php-backend/*.log
+
+/web/node_modules/
